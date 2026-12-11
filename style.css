@@ -33,9 +33,9 @@ nav a:hover{opacity:.65}
 .live.split h1 span:first-child{transform:translateX(-35vw);opacity:0}
 .live.split h1 span:last-child{transform:translateX(35vw);opacity:0}
 .discography{background:#0088bb}
-.discography h1{position:absolute;top:30%;transition:top 1s}
-.discography.show h1{top:13%}
-.marquee{position:absolute;top:calc(48% - 50px);display:flex;width:max-content;gap:60px;opacity:0;transition:opacity 1s}
+.discography h2{position:absolute;top:30%; font-size:64px;}
+.discography.show h2{top:13%}
+.marquee{position:absolute;top:calc(48% - 100px);display:flex;width:max-content;gap:60px;opacity:0;transition:opacity 1s}
 .discography.show .marquee{opacity:1}
 .track{display:flex;gap:60px;animation:scroll 48s linear infinite}
 .track img{width:clamp(220px,25vw,400px);height:clamp(220px,25vw,400px);object-fit:contain;flex:none}
