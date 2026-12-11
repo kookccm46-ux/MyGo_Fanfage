@@ -1,0 +1,60 @@
+@font-face{font-family:Ssurround;src:url('assets/ssurround.woff2')}
+@font-face{font-family:Pretendard;src:url('assets/pretendard.woff2')}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;color:#fff;font-family:Ssurround, sans-serif}
+body{overflow-x:hidden}
+header{position:fixed;z-index:10;top:0;left:0;width:100%;height:96px;padding:12px max(5vw,32px);display:flex;align-items:center;justify-content:space-between;background:#000;transition:background .35s,color .35s}
+header:hover{background:#fff}
+header .brand img{width:160px;max-height:76px;object-fit:contain}
+nav{display:flex;gap:clamp(28px,7vw,120px)}
+nav a{color:#0088bb;text-decoration:none}
+nav a:hover{opacity:.65}
+.social{display:flex;gap:20px}
+.social img{width:26px;height:26px;object-fit:contain}
+.panel{height:100svh;position:relative;overflow:hidden;display:grid;place-items:center;background:#000}
+.panel video{position:absolute;width:100%;height:100%;object-fit:cover;opacity:1}
+.hero{background:#000}
+.hint{position:absolute;bottom:28px;letter-spacing:.2em;font-size:12px}
+.animation h1,.game h1,.live h1,.discography h1{z-index:2;font-size:clamp(48px,8vw,116px);margin:0;transition:opacity 1.4s,transform 1.2s}
+.animation h1{opacity:0}
+.animation.ready h1{opacity:1}
+.game h1{opacity:0;transition:opacity 1s}
+.game video{opacity:0;transition:opacity 1.2s}
+.game.playing h1{opacity:0}
+.game.ready h1{opacity:1}
+.game.ready video{opacity:.85}
+.game.playing video{opacity:.85}
+.live{background:#fff}
+.live-window{position:absolute;width:10vw;height:10vw;min-width:100px;min-height:100px;overflow:hidden;transition:all 1s ease;background:#000}
+.live.open .live-window{width:100vw;height:100svh}
+.live h1{color:#fff;display:flex;gap:.25em;opacity:0}
+.live h1 span{transition:transform .35s ease,opacity .35s ease}
+.live.active h1{opacity:1}
+.live.split h1 span:first-child{transform:translateX(-35vw);opacity:0}
+.live.split h1 span:last-child{transform:translateX(35vw);opacity:0}
+.discography{background:#0088bb}
+.discography h1{position:absolute;top:30%;transition:top 1s}
+.discography.show h1{top:13%}
+.marquee{position:absolute;top:calc(48% - 50px);display:flex;width:max-content;gap:60px;opacity:0;transition:opacity 1s}
+.discography.show .marquee{opacity:1}
+.track{display:flex;gap:60px;animation:scroll 48s linear infinite}
+.track img{width:clamp(220px,25vw,400px);height:clamp(220px,25vw,400px);object-fit:contain;flex:none}
+@keyframes scroll{to{transform:translateX(calc(-100% - 60px))}
+}
+footer{text-align:center;background:#fff;color:#111;padding:70px 20px 80px;font:400 20px/1.5 Pretendard,sans-serif}
+footer b{color:#0088bb;font-weight:700;display:block;margin-bottom:24px}
+footer p+p{margin-top:24px}
+@media(max-width:700px){header{height:74px;padding:8px 16px}
+.brand img{width:100px}
+nav{gap:10px;font-size:11px}
+.social{display:none}
+.track{gap:28px}
+.track img{width:65vw;height:65vw}
+}
+
+
+
+
+
+
+
