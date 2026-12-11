@@ -53,3 +53,8 @@ document.querySelector('#trackcopy').innerHTML=albums+albums;
 
 
 
+
+const siteHeader=document.querySelector('header');
+function updateHeaderSurface(){siteHeader.classList.toggle('header-transparent',window.scrollY>=window.innerHeight*.65)}
+window.addEventListener('scroll',updateHeaderSurface,{passive:true});window.addEventListener('resize',updateHeaderSurface);updateHeaderSurface();
+
