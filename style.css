@@ -58,3 +58,8 @@ nav{gap:10px;font-size:11px}
 
 
 
+
+header.header-transparent{background:rgba(0,0,0,.5)}
+header.header-transparent:hover{background:rgba(0,0,0,.5)}
+
+
