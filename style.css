@@ -5,7 +5,7 @@ html,body{margin:0;background:#000;color:#fff;font-family:Ssurround, sans-serif}
 body{overflow-x:hidden}
 header{position:fixed;z-index:10;top:0;left:0;width:100%;height:96px;padding:12px max(5vw,32px);display:flex;align-items:center;justify-content:space-between;background:#000;transition:background .35s,color .35s}
 header:hover{background:#fff}
-header .brand img{width:160px;max-height:76px;object-fit:contain}
+header .brand img{width:160px;max-height:76px;object-fit:contain; transform: translateX(170px)}
 nav{display:flex;gap:clamp(28px,7vw,120px)}
 nav a{color:#0088bb;text-decoration:none}
 nav a:hover{opacity:.65}
